@@ -4,7 +4,7 @@ public class RandKit extends JFrame {
     public RandKit() {
         super("RandKit");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-        setSize(800, 600);
+        setSize(800, 700);
         setLocationRelativeTo(null);
     }
 

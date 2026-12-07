@@ -1,2 +1,2 @@
 # RandKit
-Hellow world
+This is the collection of multiple random game
